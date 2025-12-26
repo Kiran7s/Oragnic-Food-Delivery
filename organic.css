@@ -1,0 +1,115 @@
+/* ===== CUSTOM HEADER & TOPBAR OVERRIDES ===== */
+
+/* Fix topbar always at top */
+#topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1100;
+  background: #ffffff;
+}
+
+/* Push header below topbar */
+#masthead {
+  margin-top: 55px;
+}
+
+/* Topbar layout alignment */
+.topbar_section .row {
+  align-items: center;
+}
+
+/* Email & phone inline */
+.top-email, .top-call {
+  display: flex;
+  align-items: center;
+}
+
+.top-email i,
+.top-call i {
+  color: #5e2ced;
+  font-size: 16px;
+}
+
+.header-email,
+.header-calling {
+  color: #333;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.header-email:hover,
+.header-calling:hover {
+  color: #5e2ced;
+}
+
+/* Social icons right aligned */
+.socialbox {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.socialbox a {
+  color: #5e2ced;
+  font-size: 14px;
+}
+
+.socialbox a:hover {
+  color: #f0b425;
+}
+
+/* Main menu alignment right */
+.header-nav .innermenubox {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* Desktop menu */
+@media (min-width: 992px) {
+  .nav_wrap {
+    display: flex;
+    align-items: center;
+  }
+
+  #site-navigation ul {
+    display: flex;
+    gap: 25px;
+  }
+}
+
+/* Mobile fixes */
+@media (max-width: 991px) {
+  #topbar {
+    position: relative;
+  }
+
+  #masthead {
+    margin-top: 0;
+  }
+
+  .socialbox {
+    justify-content: center;
+    margin-top: 10px;
+  }
+}
+
+/* Slider overlay improvement */
+#slider .carousel-item img {
+  filter: brightness(0.75);
+}
+
+/* Buttons style */
+.slide_btn a {
+  background: #5e2ced;
+  color: #fff;
+  padding: 10px 26px;
+  border-radius: 4px;
+}
+
+.slide_btn a:hover {
+  background: #f0b425;
+  color: #000;
+}
